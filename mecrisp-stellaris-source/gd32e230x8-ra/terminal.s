@@ -40,10 +40,10 @@
 
    @ Reset and clock unit registers
 
-   .equ RCC_BASE        ,   0x40021000
-   .equ RCU_AHBEN       ,   RCC_BASE + 0x14
-   .equ RCU_APB2EN      ,   RCC_BASE + 0x18
-   .equ RCU_APB1EN      ,   RCC_BASE + 0x1C
+   .equ RCU_BASE        ,   0x40021000
+   .equ RCU_AHBEN       ,   RCU_BASE + 0x14
+   .equ RCU_APB2EN      ,   RCU_BASE + 0x18
+   .equ RCU_APB1EN      ,   RCU_BASE + 0x1C
 	
    @ USART registers
 
